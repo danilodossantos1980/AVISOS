@@ -3,7 +3,7 @@
     {
       "id": "mvsev02pg22vs2",
       "nome": ">> INSCRIÇÕES ABERTAS <<",
-      "url": "https://montelibanoriopreto.com.br/auth?redirect=%2Fapp",
+      "url": "https://montelibanoriopreto.com.br/auth",
       "ativo": true,
       "novaAba": false,
       "inicio": "2026-10-28",
@@ -147,7 +147,7 @@
     {
       "id": "mvsettup97yid8",
       "nome": ">> INSCRIÇÕES ABERTAS <<",
-      "url": "https://montelibano.sefcc.com.br/login",
+      "url": "https://montelibanoriopreto.com.br/auth",
       "ativo": true,
       "novaAba": false,
       "inicio": "2026-10-28",
