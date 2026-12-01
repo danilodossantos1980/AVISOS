@@ -158,9 +158,9 @@
     {
       "id": "mwl9s45ksc6izj",
       "nome": "QUER PATROCINAR CONFIRA EQUIPES DISPONÍVEIS",
-      "url": "https://campeonatos.montelibano.workers.dev/uniformes",
+      "url": "https://portalcampeonatos.com.br/uniformes",
       "ativo": true,
-      "novaAba": true,
+      "novaAba": false,
       "inicio": "2026-11-17",
       "fim": "2026-12-31",
       "imagem": "",
